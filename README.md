@@ -4,7 +4,7 @@ A simple, modern-looking Java Swing to-do list application with a glass-style UI
 
 ## 📸 App Preview
 
-![Todo App UI](images/todo-ui.png)
+![Todo App UI](todo-ui.png)
 
 ## Features
 
